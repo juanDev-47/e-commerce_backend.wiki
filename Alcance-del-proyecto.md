@@ -5,3 +5,9 @@
 * Los vendedores se podran registrar en el e-commerce para poder vender sus productos
 * Los compradores se podran registrar en el e-commerce para realizar la compra de los productos
 
+# Herramientas o servicios a utilizar
+
+* Kubernetes
+* pipelines CI/CD
+* Github actions ó Jenkins
+* 
